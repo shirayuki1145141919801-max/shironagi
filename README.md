@@ -1,40 +1,45 @@
 # Shironagi — Personal AI Agent Platform
 
-An experimental personal AI agent platform focused on multi-agent orchestration, persistent context, and practical AI applications.
+Shironagi is an independently developed personal AI agent platform exploring multi-agent orchestration, persistent context, model routing, and practical tool use.
 
 ## Project Overview
 
-Shironagi aims to create a unified environment where a primary AI agent coordinates specialized agents, manages context, and delegates tasks across different AI models and tools.
+The project is designed around a coordinating agent that manages conversation context and delegates work to specialized agents and external tools. The current development approach prioritizes a usable demonstration and iterative improvement driven by real usage.
 
-## Development Focus
+## Development Areas
 
-- Multi-agent orchestration and task delegation
-- Multi-provider model routing
-- Persistent memory and context management
-- MCP and external tool integration
-- Human-supervised execution
-- Automated testing and code review
+- **Multi-agent orchestration:** coordinating a primary agent and task-specific agents.
+- **Model routing:** selecting models according to task requirements and available capabilities.
+- **Persistent context:** maintaining useful project context across longer workflows.
+- **Tool integration:** connecting agents to external tools and services, including MCP-based integrations.
+- **Software engineering workflows:** supporting implementation, debugging, testing, review, and maintenance.
 
-## Application Scenarios
+## Application Directions
 
-### Japanese–Chinese Translation
+### Japanese–Chinese Subtitle Workflow
 
-An AI-assisted workflow for subtitle translation, terminology management, speech recognition, and translation quality assurance.
+A practical application area is Japanese-to-Simplified-Chinese subtitle work, including translation, proofreading, terminology consistency, speech recognition, and quality assurance. These are target workflows for development and evaluation; this page does not claim that every capability is already automated or production-ready.
 
-### AI-Assisted Software Development
+### AI-Assisted Development
 
-Coordinating coding agents for implementation, debugging, review, and project management.
+Shironagi explores how multiple agents can collaborate on software tasks, from planning and implementation to debugging and review, with human oversight.
 
 ### Embodied AI
 
-Exploring future integration with VRChat to enable interactive virtual AI companions.
+A longer-term direction is to explore an interactive AI presence connected to VRChat. This remains a future development direction rather than a completed feature.
 
 ## Current Status
 
-Under active independent development. The current priority is a functional prototype, reliable agent coordination, and real-world workflow validation. The development focus and application scenarios above describe the project's intended scope, not a list of fully shipped features.
+**Stage:** Active independent development / prototype.
 
-The implementation is not publicly released. This repository serves as a public project showcase and development roadmap.
+The immediate priority is a functional demo, reliable agent coordination, and validation through real tasks. The implementation repository and internal project materials are not published here.
 
-## Future Plans
+## Why Grok for Builders
 
-Explore Grok API and Grok Build integration, evaluate cross-model collaboration, and improve agent reliability through practical testing.
+I am interested in evaluating Grok as both a model provider and a development tool within a multi-agent system. Areas of exploration include coding assistance, long-context reasoning, tool calling, MCP integration, and Japanese-language workflows.
+
+I hope to provide practical feedback based on hands-on development and evaluation rather than hypothetical use cases.
+
+## Notes
+
+This repository is a public project overview and roadmap. It does not contain the private implementation, credentials, user data, or internal conversation records.
